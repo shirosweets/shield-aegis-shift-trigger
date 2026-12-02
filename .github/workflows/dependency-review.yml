@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   dependency-review:
-    uses: devops-actions/.github/.github/workflows/dependency-review.yml@4b37bf2261e6208f77520bc3719a8f8b9653e551 # main
+    uses: devops-actions/.github/.github/workflows/dependency-review.yml@cc37a8ea84a2734058e377bd559593e73acd3925 # main
     permissions:
       contents: read
       pull-requests: write
